@@ -1,0 +1,8 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+tailored_resume.pdf
+temp_*.pdf
+applications.csv
+.DS_Store
